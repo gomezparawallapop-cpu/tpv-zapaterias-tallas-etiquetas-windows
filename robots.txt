@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/sitemap.xml
