@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TPV para Zapaterías y Tiendas de Calzado en Windows | Stock, Tallas EU y Etiquetas</title>
+  <meta name="description" content="Guía práctica para zapaterías en Windows: control de stock por modelo, color y número EU, búsqueda rápida en almacén, etiquetas de caja, cambios de talla y VeriFactu con Carrito5.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="TPV para Zapaterías y Tiendas de Calzado en Windows">
+  <meta property="og:description" content="Controla stock por modelo, color y número EU, imprime etiquetas de caja y gestiona cambios de talla y VeriFactu en Windows local.">
+  <meta property="og:url" content="https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TPV para Zapaterías y Tiendas de Calzado en Windows">
+  <meta name="twitter:description" content="Guía operativa para zapaterías: tallas EU, etiquetas por par, devoluciones y facturación en Windows local.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "TPV para Zapaterías y Tiendas de Calzado en Windows",
+    "description": "Guía operativa de mostrador y almacén para zapaterías sobre control de stock por modelo, color y número EU, etiquetas por par, cambios de talla y preparación de facturación VeriFactu.",
+    "inLanguage": "es",
+    "mainEntityOfPage": "https://gomezparawallapop-cpu.github.io/tpv-zapaterias-tallas-etiquetas-windows/",
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Carrito5 TPV Zapaterías",
+      "operatingSystem": "Windows",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://www.carrito5.com/tpv-zapateria.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo controlar el stock de zapatos por modelo, color y número EU sin ir a ciegas al almacén?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Organizando cada artículo en una matriz de tallas y colores dentro del TPV local para ver al instante cuántas unidades quedan de cada número EU antes de buscar la caja en trastienda."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué ocurre en el inventario cuando un cliente cambia un número o devuelve un par?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Al localizar el ticket o leer la etiqueta de la caja en el mostrador, el programa suma de nuevo al stock el número devuelto, descuenta el nuevo par entregado o emite un vale de compra si el cliente decide más adelante."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta el TPV local de Carrito5 para una zapatería?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El Plan Inicio en Windows local es gratis hasta 50 facturas al mes con artículos, clientes y proveedores ilimitados. La licencia perpetua en Windows local cuesta 333 EUR en pago único, y existe la alternativa opcional en nube Cuanube por 99,99 EUR al mes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué plazos vigentes tiene VeriFactu para zapaterías?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El calendario vigente del RD 1007/2023 fija el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Posibles referencias a un aplazamiento hacia octubre de 2028 no tienen publicación firme en el BOE."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --text: #1c2430;
+      --muted: #526071;
+      --accent: #0f4c81;
+      --accent-soft: #e8f1fa;
+      --border: #d8e1eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f4c81 0%, #1d3557 100%);
+      color: #ffffff;
+      padding: 2.5rem 1.25rem;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    header h1 {
+      margin: 0 0 0.65rem;
+      font-size: 1.95rem;
+      line-height: 1.25;
+    }
+    header p {
+      margin: 0;
+      max-width: 720px;
+      opacity: 0.94;
+    }
+    nav.top-nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 0;
+    }
+    nav.top-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      margin-right: 1.25rem;
+      font-size: 0.95rem;
+    }
+    nav.top-nav a:hover { text-decoration: underline; }
+    main { padding: 2rem 0 3rem; }
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      margin-top: 0;
+      color: #102a43;
+      font-size: 1.35rem;
+    }
+    h3 {
+      color: #1d3557;
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+    a { color: var(--accent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .box {
+      background: var(--accent-soft);
+      border: 1px solid #c9ddf2;
+      border-radius: 8px;
+      padding: 1rem 1.1rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.85rem;
+      text-align: left;
+    }
+    th {
+      background: #eef4fa;
+      color: #102a43;
+    }
+    .note {
+      background: #f9fafb;
+      border-left: 4px solid var(--accent);
+      padding: 0.85rem 1rem;
+      margin: 1rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 1.25rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>TPV para Zapaterías y Tiendas de Calzado en Windows</h1>
+      <p>Cómo controlar el stock exacto por modelo, color y número EU, acelerar las búsquedas en almacén, imprimir etiquetas de caja por par y resolver cambios de talla y facturación VeriFactu desde un TPV local.</p>
+    </div>
+  </header>
+
+  <nav class="top-nav" aria-label="Navegación de la guía">
+    <div class="container">
+      <a href="./">Guía principal</a>
+      <a href="./etiquetas-cambios-y-devoluciones.html">Etiquetas, cambios y devoluciones</a>
+      <a href="#precios">Modalidades y precios</a>
+      <a href="#verifactu">VeriFactu</a>
+      <a href="#faq">Preguntas frecuentes</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h2>El problema real en tienda: tallas sueltas, trastienda y cambios de número</h2>
+      <p>Cuando un cliente pide un 39 en otro color o un 42 que vio en el escaparate, la venta depende de saber al instante si ese par existe en almacén. Sin una matriz fiable de modelo, color y numeración EU, el dependiente pierde minutos buscando cajas vacías y descubre descuadres cuando el cliente ya se ha marchado.</p>
+      <div class="grid">
+        <div class="box">
+          <h3>Stock exacto por número EU</h3>
+          <p>Visualiza qué pares quedan disponibles del 35 al 46 en cada variante de color sin consultar libretas ni hojas dispersas.</p>
+        </div>
+        <div class="box">
+          <h3>Etiquetado por par y caja</h3>
+          <p>Asigna código de barras único a cada talla y color para cobrar en segundos con lector óptico e inventariar por estantería.</p>
+        </div>
+        <div class="box">
+          <h3>Cambios sin errores de inventario</h3>
+          <p>Registra devoluciones, cambios de número o vales de tienda con ajuste inmediato del par que entra y del par que sale.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Flujo operativo en Windows local con Carrito5</h2>
+      <p>Un <a href="https://www.carrito5.com/tpv-zapateria.html">software TPV para zapaterías y tiendas de calzado</a> instalado directamente en el ordenador Windows del mostrador permite vender, consultar existencias y emitir comprobantes sin depender de que el router o la línea de internet respondan en horas punta.</p>
+      <ul>
+        <li><strong>Búsqueda rápida antes de entrar al almacén:</strong> introduce la referencia o escanea el zapato de exposición para comprobar en pantalla las tallas EU disponibles y su ubicación.</li>
+        <li><strong>Control de recepción de pedidos:</strong> al recibir un surtido de temporada, da de alta las curvas de numeración completas y genera sus etiquetas de caja desde la misma pantalla.</li>
+        <li><strong>Cobros claros en mostrador:</strong> admite efectivo, tarjeta en datáfono externo, pagos divididos o aplicación de vales pendientes de cambios anteriores, manteniendo el <a href="https://www.carrito5.com/tpv-zapateria.html">control de stock por modelo, color y número EU en Carrito5</a>.</li>
+      </ul>
+      <p class="note">Si en tu establecimiento también ofreces servicios de taller o vendes complementos de piel, consulta la operativa específica de <a href="https://www.carrito5.com/tpv-reparacion-calzado.html">gestión de arreglos y reparación de calzado</a> y el <a href="https://www.carrito5.com/tpv-marroquineria-bolsos-piel.html">TPV para marroquinería, bolsos y complementos de piel</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Etiquetado de cajas, rebajas y tickets regalo</h2>
+      <p>El etiquetado ordenado evita confundir tallas parecidas o precios de temporadas distintas durante campañas de rebajas. En la ficha complementaria sobre <a href="./etiquetas-cambios-y-devoluciones.html">etiquetas por par, cambios de número y devoluciones en zapatería</a> detallamos cómo estructurar códigos de barras por variante y cómo emitir tickets regalo sin mostrar el importe.</p>
+    </section>
+
+    <section class="card" id="precios">
+      <h2>Modalidades disponibles en Carrito5</h2>
+      <p>Para tiendas con rotación constante o comercios especializados con pocas ventas al día donde cada venta pesa mucho, conviene elegir una estructura de costes previsible:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Modalidad</th>
+            <th>Despliegue</th>
+            <th>Condiciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Plan Inicio</strong></td>
+            <td>Windows local</td>
+            <td>Gratis hasta 50 facturas al mes; artículos, clientes y proveedores ilimitados.</td>
+          </tr>
+          <tr>
+            <td><strong>Licencia perpetua Carrito5</strong></td>
+            <td>Windows local</td>
+            <td>333 EUR en pago único, sin cuotas mensuales obligatorias.</td>
+          </tr>
+          <tr>
+            <td><strong>Cuanube (opcional)</strong></td>
+            <td>Nube</td>
+            <td>99,99 EUR/mes para negocios que prefieran trabajar en entorno nube.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="verifactu">
+      <h2>Facturación y plazos vigentes de VeriFactu (RD 1007/2023)</h2>
+      <p>La gestión diaria de tickets y facturas simplificadas en una zapatería debe mantenerse alineada con la normativa española de sistemas informáticos de facturación:</p>
+      <ul>
+        <li><strong>Sociedades mercantiles:</strong> plazo vigente el <strong>1 de enero de 2027</strong>.</li>
+        <li><strong>Autónomos:</strong> plazo vigente el <strong>1 de julio de 2027</strong>.</li>
+        <li><strong>Situación de posibles aplazamientos:</strong> cualquier mención a un posible traslado a octubre de 2028 no cuenta con publicación firme en el BOE, por lo que no debe darse por definitivo.</li>
+      </ul>
+      <p>Integrar la emisión de tickets, facturas simplificadas y devoluciones dentro del flujo habitual de caja facilita llegar a las fechas vigentes con los datos ordenados, sin depender de procesos paralelos ni promesas legales absolutas.</p>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>Preguntas frecuentes sobre TPV para zapaterías</h2>
+      <h3>¿Puedo dar de alta cientos de modelos con muchas tallas en el Plan Inicio gratuito?</h3>
+      <p>Sí. El Plan Inicio gratuito incluye artículos, clientes y proveedores ilimitados en Windows local, con límite de hasta 50 facturas al mes.</p>
+
+      <h3>¿Necesito conexión permanente a internet en el almacén o mostrador?</h3>
+      <p>No para operar en local con Carrito5 sobre Windows: las consultas de tallas, impresión de etiquetas y ventas de mostrador siguen funcionando en el propio equipo.</p>
+
+      <h3>¿Cómo evito descuadres cuando un cliente cambia unos zapatos por otro número?</h3>
+      <p>Registrando el cambio desde el propio ticket de compra para devolver al inventario el par recibido y descontar automáticamente la nueva talla entregada.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Guía operativa independiente sobre gestión de zapaterías y tiendas de calzado en Windows · <a href="./etiquetas-cambios-y-devoluciones.html">Ver guía de etiquetas y cambios</a>
+    </div>
+  </footer>
+</body>
+</html>
